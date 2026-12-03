@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Thank You Message Creator — A Heartfelt Tribute to ATI Staff</title>
+    <meta
+      name="description"
+      content="Create a personalized, respectful Thank You message for any ATI lecturer or staff member with live preview, validation, clipboard copy, and card generation."
+    />
+    <meta property="og:title" content="Personal Thank You Message Creator — ATI Staff Tribute" />
+    <meta
+      property="og:description"
+      content="Compose respectful appreciation messages for ATI staff with live preview and localStorage saving."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23061225'/%3E%3Crect x='5' y='5' width='54' height='54' rx='9' fill='none' stroke='%23D4AF37' stroke-width='2'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23D4AF37'%3EA%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body data-page="create">
+    <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-wordmark">ATI Tribute</a>
+
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <a href="./about.html" class="nav-link">About</a>
+          <a href="./messages.html" class="nav-link">Messages</a>
+          <a href="./create.html" class="nav-link is-active" aria-current="page">Create</a>
+          <a href="./cards.html" class="nav-link">Cards</a>
+          <a href="./gallery.html" class="nav-link">Gallery</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="./contact.html" class="btn btn-gold-outline btn-sm">Contact</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuToggle"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation" hidden>
+        <div class="container mobile-drawer-links">
+          <a href="./index.html" class="mobile-nav-link">Home</a>
+          <a href="./about.html" class="mobile-nav-link">About This Appreciation</a>
+          <a href="./messages.html" class="mobile-nav-link">Messages of Gratitude</a>
+          <a href="./create.html" class="mobile-nav-link is-active" aria-current="page">Message Creator</a>
+          <a href="./cards.html" class="mobile-nav-link">Digital Cards</a>
+          <a href="./gallery.html" class="mobile-nav-link">Staff Gallery</a>
+          <a href="./contact.html" class="mobile-nav-link">Contact &amp; Feedback</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="mainContent">
+      <section class="page-banner">
+        <div class="container">
+          <p class="eyebrow-text">Personal Tribute Studio</p>
+          <h1 class="page-title">Personal Thank You Message Creator</h1>
+          <p class="page-subtitle">
+            Compose a respectful, sincere appreciation letter dedicated to an ATI staff member with live preview, input validation, local saving, and instant Digital Card export.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container studio-split">
+          <div class="luxury-panel">
+            <h2 class="panel-title">Compose Staff Tribute</h2>
+            <p class="panel-subtitle">Enter the student name, ATI staff member name, category, and message below.</p>
+
+            <form id="createMessageForm" class="atelier-form" novalidate>
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="studentName" class="form-label">Student Name</label>
+                  <input
+                    type="text"
+                    id="studentName"
+                    name="studentName"
+                    class="form-input"
+                    placeholder="e.g., Your Full Name"
+                    maxlength="60"
+                    required
+                  />
+                  <p id="studentNameError" class="form-error" role="alert" hidden></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="staffName" class="form-label">Staff Member&rsquo;s Name</label>
+                  <input
+                    type="text"
+                    id="staffName"
+                    name="staffName"
+                    class="form-input"
+                    placeholder="e.g., Lecturer / Staff Name"
+                    maxlength="60"
+                    required
+                  />
+                  <p id="staffNameError" class="form-error" role="alert" hidden></p>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="staffCategory" class="form-label">Staff Category</label>
+                <select id="staffCategory" name="staffCategory" class="form-select" required>
+                  <option value="">Select an ATI staff category...</option>
+                  <option value="Thank You to Lecturers">Thank You to Lecturers</option>
+                  <option value="Appreciation to Academic Staff">Appreciation to Academic Staff</option>
+                  <option value="Gratitude to Non-Academic Staff">Gratitude to Non-Academic Staff</option>
+                  <option value="Thank You to Administrative Staff">Thank You to Administrative Staff</option>
+                  <option value="Appreciation to Technical and Support Staff">Appreciation to Technical and Support Staff</option>
+                  <option value="Special Appreciation to All ATI Staff">Special Appreciation to All ATI Staff</option>
+                </select>
+                <p id="staffCategoryError" class="form-error" role="alert" hidden></p>
+              </div>
+
+              <div class="form-group">
+                <div class="label-with-counter">
+                  <label for="customMessage" class="form-label">Custom Appreciation Message</label>
+                  <span id="charCounter" class="meta-line tabular-nums">0 / 500 characters</span>
+                </div>
+                <textarea
+                  id="customMessage"
+                  name="customMessage"
+                  class="form-textarea"
+                  rows="6"
+                  maxlength="500"
+                  placeholder="Write a respectful message of appreciation (or click 'Insert Academic Template' in the preview panel)..."
+                  required
+                ></textarea>
+                <p id="customMessageError" class="form-error" role="alert" hidden></p>
+              </div>
+
+              <div class="form-actions-bar">
+                <button type="submit" id="generateMessageBtn" class="btn btn-gold">
+                  Generate Thank You Message
+                </button>
+                <button type="button" id="copyComposedBtn" class="btn btn-gold-outline">
+                  Copy Message
+                </button>
+                <button type="button" id="resetComposerBtn" class="btn btn-ghost">
+                  Reset Form
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <aside class="preview-column" aria-label="Live Appreciation Message Preview">
+            <div class="luxury-panel live-preview-frame" id="livePreviewPanel">
+              <div class="preview-header-meta">
+                <span class="meta-line" id="previewCategoryLabel">Category &middot; Unselected</span>
+                <span class="meta-line">Live Message Preview</span>
+              </div>
+
+              <div class="preview-divider" aria-hidden="true"></div>
+
+              <p class="preview-salutation" id="previewStaffName">Dear [Staff Member&rsquo;s Name],</p>
+
+              <blockquote class="preview-body-quote" id="previewMessageBody">
+                I would like to express my heartfelt gratitude for your dedication, guidance, encouragement, and continuous support throughout my HND IT academic journey at ATI. Your contribution has made a meaningful difference in my education and personal development.
+              </blockquote>
+
+              <p class="preview-closing-line" id="previewClosingLine">Thank you for everything you have done.</p>
+              <p class="preview-signature" id="previewStudentName">With sincere appreciation,<br />[Student Name]</p>
+
+              <div class="preview-divider" aria-hidden="true"></div>
+
+              <div class="preview-footer-actions">
+                <button type="button" id="sendToCardBtn" class="btn btn-gold-outline btn-sm">
+                  Create Digital Card &rarr;
+                </button>
+                <button type="button" id="useTemplateBtn" class="text-link-btn">
+                  Insert Academic Template
+                </button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section-deep">
+        <div class="container">
+          <div class="section-header-split">
+            <div>
+              <p class="eyebrow-text">Saved in Browser</p>
+              <h2 class="section-title">Generated Staff Tributes</h2>
+            </div>
+            <button type="button" id="clearCustomNotesBtn" class="btn btn-ghost btn-sm" hidden>
+              Clear Saved Tributes
+            </button>
+          </div>
+
+          <div id="savedMessagesGrid" class="messages-grid" aria-live="polite"></div>
+
+          <div id="savedMessagesEmpty" class="empty-state-panel">
+            <h3 class="empty-state-title">No generated tributes saved yet</h3>
+            <p class="empty-state-text">
+              Complete the form above and click &ldquo;Generate Thank You Message&rdquo; to preview, copy, and store your personalised ATI staff tribute locally.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-col">
+          <a href="./index.html" class="brand-wordmark">ATI Tribute</a>
+          <p class="footer-summary">
+            A personal student appreciation project created by an HND IT student to honour ATI lecturers, academic staff, and support teams. Not an official ATI institutional platform.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-link-list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About This Appreciation</a></li>
+            <li><a href="./messages.html">Messages of Gratitude</a></li>
+            <li><a href="./create.html">Message Creator</a></li>
+            <li><a href="./cards.html">Digital Cards</a></li>
+            <li><a href="./gallery.html">Staff Appreciation Gallery</a></li>
+            <li><a href="./contact.html">Contact &amp; Feedback</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-theme-col">
+          <h3 class="footer-heading">Atmosphere Preset</h3>
+          <p class="footer-theme-desc">Personalise navy contrast and gold foil warmth across every page.</p>
+          <div class="theme-switcher" role="group" aria-label="Theme finish selector">
+            <button type="button" class="theme-btn" data-theme-option="royal">Royal Navy</button>
+            <button type="button" class="theme-btn" data-theme-option="obsidian">Deep Obsidian</button>
+            <button type="button" class="theme-btn" data-theme-option="champagne">Champagne Gold</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="footer-copyright">&copy; <span data-current-year>2026</span> HND IT Student Tribute Project. Personal student appreciation project &mdash; not an official ATI website.</p>
+        <button type="button" class="back-to-top-btn" id="backToTopBtn">Back to Top &uarr;</button>
+      </div>
+    </footer>
+
+    <div id="toastContainer" class="toast-container" role="status" aria-live="polite"></div>
+
+    <script type="module" src="./js/create.js"></script>
+  </body>
+</html>

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact &amp; Feedback — A Heartfelt Tribute to ATI Staff</title>
+    <meta
+      name="description"
+      content="Submit appreciation feedback with real-time validation and localStorage history. Submissions are stored locally in your browser."
+    />
+    <meta property="og:title" content="Contact &amp; Feedback — ATI Staff Tribute" />
+    <meta
+      property="og:description"
+      content="Interactive feedback page with form validation and transparent browser localStorage history."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23061225'/%3E%3Crect x='5' y='5' width='54' height='54' rx='9' fill='none' stroke='%23D4AF37' stroke-width='2'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23D4AF37'%3EA%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body data-page="contact">
+    <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-wordmark">ATI Tribute</a>
+
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <a href="./about.html" class="nav-link">About</a>
+          <a href="./messages.html" class="nav-link">Messages</a>
+          <a href="./create.html" class="nav-link">Create</a>
+          <a href="./cards.html" class="nav-link">Cards</a>
+          <a href="./gallery.html" class="nav-link">Gallery</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="./contact.html" class="btn btn-gold-outline btn-sm" aria-current="page">Contact</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuToggle"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation" hidden>
+        <div class="container mobile-drawer-links">
+          <a href="./index.html" class="mobile-nav-link">Home</a>
+          <a href="./about.html" class="mobile-nav-link">About This Appreciation</a>
+          <a href="./messages.html" class="mobile-nav-link">Messages of Gratitude</a>
+          <a href="./create.html" class="mobile-nav-link">Message Creator</a>
+          <a href="./cards.html" class="mobile-nav-link">Digital Cards</a>
+          <a href="./gallery.html" class="mobile-nav-link">Staff Gallery</a>
+          <a href="./contact.html" class="mobile-nav-link is-active" aria-current="page">Contact &amp; Feedback</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="mainContent">
+      <section class="page-banner">
+        <div class="container">
+          <p class="eyebrow-text">Student Feedback &amp; Notes</p>
+          <h1 class="page-title">Contact &amp; Feedback</h1>
+          <p class="page-subtitle">
+            Record reflections or appreciation feedback with real-time validation and persistent browser storage history.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="local-storage-notice" role="note">
+            <h2 class="notice-heading">Important Local Storage Notice</h2>
+            <p class="notice-copy">
+              This is a personal frontend-only student appreciation project. All feedback submissions are validated in real time and stored locally in your browser via <code>localStorage</code>&mdash;submissions are <strong>not sent to ATI staff</strong> unless a backend or email service is integrated.
+            </p>
+          </div>
+
+          <div class="studio-split">
+            <div class="luxury-panel">
+              <h2 class="panel-title">Submit Appreciation Feedback</h2>
+              <p class="panel-subtitle">All fields are validated before saving to your browser&rsquo;s local history.</p>
+
+              <form id="contactForm" class="atelier-form" novalidate>
+                <div class="form-group">
+                  <label for="contactName" class="form-label">Student Name</label>
+                  <input
+                    type="text"
+                    id="contactName"
+                    name="contactName"
+                    class="form-input"
+                    placeholder="Enter your name"
+                    maxlength="80"
+                    required
+                  />
+                  <p id="contactNameError" class="form-error" role="alert" hidden></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactEmail" class="form-label">Email Address</label>
+                  <input
+                    type="email"
+                    id="contactEmail"
+                    name="contactEmail"
+                    class="form-input"
+                    placeholder="student@example.com"
+                    maxlength="120"
+                    required
+                  />
+                  <p id="contactEmailError" class="form-error" role="alert" hidden></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactSubject" class="form-label">Subject</label>
+                  <input
+                    type="text"
+                    id="contactSubject"
+                    name="contactSubject"
+                    class="form-input"
+                    placeholder="e.g., Appreciation Reflection for ATI Lecturers"
+                    maxlength="100"
+                    required
+                  />
+                  <p id="contactSubjectError" class="form-error" role="alert" hidden></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactMessage" class="form-label">Appreciation Message</label>
+                  <textarea
+                    id="contactMessage"
+                    name="contactMessage"
+                    class="form-textarea"
+                    rows="5"
+                    maxlength="600"
+                    placeholder="Write your appreciation note or feedback (minimum 15 characters)..."
+                    required
+                  ></textarea>
+                  <p id="contactMessageError" class="form-error" role="alert" hidden></p>
+                </div>
+
+                <div id="contactSuccessBanner" class="form-success-banner" role="status" hidden>
+                  Saved locally in browser storage. Remember: entries remain in your browser and are not emailed to ATI staff without a backend service.
+                </div>
+
+                <div class="form-actions-bar">
+                  <button type="submit" class="btn btn-gold">Save Feedback Locally</button>
+                  <button type="button" id="resetContactBtn" class="btn btn-ghost">Reset</button>
+                </div>
+              </form>
+            </div>
+
+            <aside class="luxury-panel history-panel" aria-label="Local Feedback Submission History">
+              <div class="history-header">
+                <div>
+                  <h2 class="panel-title">Feedback History</h2>
+                  <p class="meta-line tabular-nums" id="feedbackCount">0 stored entries</p>
+                </div>
+                <button type="button" id="clearFeedbackBtn" class="btn btn-ghost btn-sm" hidden>
+                  Clear All
+                </button>
+              </div>
+
+              <div id="feedbackHistoryList" class="feedback-history-list" aria-live="polite"></div>
+
+              <div id="feedbackEmptyState" class="empty-state-compact">
+                <p class="empty-state-title">No feedback entries recorded yet</p>
+                <p class="empty-state-text">
+                  Submissions saved from the form will appear here immediately and persist across page reloads.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-col">
+          <a href="./index.html" class="brand-wordmark">ATI Tribute</a>
+          <p class="footer-summary">
+            A personal student appreciation project created by an HND IT student to honour ATI lecturers, academic staff, and support teams. Not an official ATI institutional platform.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-link-list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About This Appreciation</a></li>
+            <li><a href="./messages.html">Messages of Gratitude</a></li>
+            <li><a href="./create.html">Message Creator</a></li>
+            <li><a href="./cards.html">Digital Cards</a></li>
+            <li><a href="./gallery.html">Staff Appreciation Gallery</a></li>
+            <li><a href="./contact.html">Contact &amp; Feedback</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-theme-col">
+          <h3 class="footer-heading">Atmosphere Preset</h3>
+          <p class="footer-theme-desc">Personalise navy contrast and gold foil warmth across every page.</p>
+          <div class="theme-switcher" role="group" aria-label="Theme finish selector">
+            <button type="button" class="theme-btn" data-theme-option="royal">Royal Navy</button>
+            <button type="button" class="theme-btn" data-theme-option="obsidian">Deep Obsidian</button>
+            <button type="button" class="theme-btn" data-theme-option="champagne">Champagne Gold</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="footer-copyright">&copy; <span data-current-year>2026</span> HND IT Student Tribute Project. Personal student appreciation project &mdash; not an official ATI website.</p>
+        <button type="button" class="back-to-top-btn" id="backToTopBtn">Back to Top &uarr;</button>
+      </div>
+    </footer>
+
+    <div id="toastContainer" class="toast-container" role="status" aria-live="polite"></div>
+
+    <script type="module" src="./js/contact.js"></script>
+  </body>
+</html>

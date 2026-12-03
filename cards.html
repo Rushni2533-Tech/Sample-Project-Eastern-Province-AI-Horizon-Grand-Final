@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Appreciation Cards — A Heartfelt Tribute to ATI Staff</title>
+    <meta
+      name="description"
+      content="Customise navy-and-gold digital thank-you cards dedicated to ATI lecturers and staff with preset headings, staff and student names, live preview, and PNG download."
+    />
+    <meta property="og:title" content="Digital Appreciation Cards — ATI Staff Tribute" />
+    <meta
+      property="og:description"
+      content="Create and download bespoke digital appreciation cards dedicated to ATI staff."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23061225'/%3E%3Crect x='5' y='5' width='54' height='54' rx='9' fill='none' stroke='%23D4AF37' stroke-width='2'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23D4AF37'%3EA%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body data-page="cards">
+    <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-wordmark">ATI Tribute</a>
+
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <a href="./about.html" class="nav-link">About</a>
+          <a href="./messages.html" class="nav-link">Messages</a>
+          <a href="./create.html" class="nav-link">Create</a>
+          <a href="./cards.html" class="nav-link is-active" aria-current="page">Cards</a>
+          <a href="./gallery.html" class="nav-link">Gallery</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="./contact.html" class="btn btn-gold-outline btn-sm">Contact</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuToggle"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation" hidden>
+        <div class="container mobile-drawer-links">
+          <a href="./index.html" class="mobile-nav-link">Home</a>
+          <a href="./about.html" class="mobile-nav-link">About This Appreciation</a>
+          <a href="./messages.html" class="mobile-nav-link">Messages of Gratitude</a>
+          <a href="./create.html" class="mobile-nav-link">Message Creator</a>
+          <a href="./cards.html" class="mobile-nav-link is-active" aria-current="page">Digital Cards</a>
+          <a href="./gallery.html" class="mobile-nav-link">Staff Gallery</a>
+          <a href="./contact.html" class="mobile-nav-link">Contact &amp; Feedback</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="mainContent">
+      <section class="page-banner">
+        <div class="container">
+          <p class="eyebrow-text">Digital Appreciation Studio</p>
+          <h1 class="page-title">Digital Appreciation Cards</h1>
+          <p class="page-subtitle">
+            Select a navy-and-gold card design, customise the heading, staff member&rsquo;s name, and student signature, preview in real time, and download as a high-resolution PNG card.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container card-studio-layout">
+          <div class="luxury-panel">
+            <h2 class="panel-title">Card Customisation</h2>
+
+            <form id="cardStudioForm" class="atelier-form" novalidate>
+              <div class="form-group">
+                <span class="form-label">Select Card Design</span>
+                <div class="design-selector-grid" id="cardDesignGrid" role="radiogroup" aria-label="Card Design Templates">
+                  <button
+                    type="button"
+                    class="design-option is-selected"
+                    data-design="royal-filigree"
+                    aria-pressed="true"
+                  >
+                    <span class="design-swatch swatch-royal" aria-hidden="true"></span>
+                    <span class="design-name">Royal Navy Filigree</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="design-option"
+                    data-design="botanical-linen"
+                    aria-pressed="false"
+                  >
+                    <span class="design-swatch swatch-botanical" aria-hidden="true"></span>
+                    <span class="design-name">Gold Botanical Foil</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="design-option"
+                    data-design="celestial-crest"
+                    aria-pressed="false"
+                  >
+                    <span class="design-swatch swatch-celestial" aria-hidden="true"></span>
+                    <span class="design-name">Academic Crest Seal</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    class="design-option"
+                    data-design="obsidian-minimal"
+                    aria-pressed="false"
+                  >
+                    <span class="design-swatch swatch-obsidian" aria-hidden="true"></span>
+                    <span class="design-name">Obsidian Gold Frame</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="cardFoilStyle" class="form-label">Gold Foil Finish</label>
+                  <select id="cardFoilStyle" class="form-select">
+                    <option value="metallic">Metallic Gold (#D4AF37)</option>
+                    <option value="champagne">Champagne Light Gold (#F5D77A)</option>
+                    <option value="ivory">Ivory &amp; Gold Trim</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="cardHeadingPreset" class="form-label">Suggested Card Headings</label>
+                  <select id="cardHeadingPreset" class="form-select">
+                    <option value="Thank You, Dear Lecturer">Thank You, Dear Lecturer</option>
+                    <option value="With Sincere Appreciation">With Sincere Appreciation</option>
+                    <option value="A Tribute to Our Dedicated ATI Staff">A Tribute to Our Dedicated ATI Staff</option>
+                    <option value="Your Guidance Made a Difference">Your Guidance Made a Difference</option>
+                    <option value="Forever Grateful to ATI">Forever Grateful to ATI</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="cardOccasion" class="form-label">Edition Label</label>
+                  <input
+                    type="text"
+                    id="cardOccasion"
+                    class="form-input"
+                    value="HND IT Student Tribute"
+                    maxlength="44"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="cardHeadline" class="form-label">Card Heading</label>
+                  <input
+                    type="text"
+                    id="cardHeadline"
+                    class="form-input"
+                    value="Thank You, Dear Lecturer"
+                    maxlength="55"
+                  />
+                </div>
+              </div>
+
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="cardRecipient" class="form-label">Staff Member&rsquo;s Name</label>
+                  <input
+                    type="text"
+                    id="cardRecipient"
+                    class="form-input"
+                    value="Dear ATI Staff Member,"
+                    maxlength="60"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="cardSender" class="form-label">Student Name / Signature</label>
+                  <input
+                    type="text"
+                    id="cardSender"
+                    class="form-input"
+                    value="With sincere appreciation, HND IT Student"
+                    maxlength="60"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cardBody" class="form-label">Appreciation Message</label>
+                <textarea
+                  id="cardBody"
+                  class="form-textarea"
+                  rows="4"
+                  maxlength="340"
+                >Thank you for sharing your knowledge, offering patient guidance, and encouraging every step of my HND IT journey at ATI. Your dedication has made a lasting difference.</textarea>
+              </div>
+
+              <div class="form-actions-bar">
+                <button type="button" id="downloadCardBtn" class="btn btn-gold">
+                  Download Card (PNG)
+                </button>
+                <button type="button" id="copyCardTextBtn" class="btn btn-gold-outline">
+                  Copy Card Text
+                </button>
+                <button type="button" id="resetCardBtn" class="btn btn-ghost">
+                  Reset
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card-stage-column">
+            <div class="card-stage-header">
+              <span class="meta-line" id="activeDesignLabel">Design &middot; Royal Navy Filigree</span>
+              <span class="meta-line">1600 &times; 1120 px Print-Ready Export</span>
+            </div>
+
+            <div class="card-preview-wrapper">
+              <article
+                id="digitalCardPreview"
+                class="digital-card theme-royal-filigree foil-metallic"
+                aria-label="Interactive Digital Appreciation Card Preview"
+              >
+                <div class="card-backdrop-image" aria-hidden="true"></div>
+                <div class="card-inner-frame">
+                  <div class="card-corner card-corner-tl" aria-hidden="true"></div>
+                  <div class="card-corner card-corner-tr" aria-hidden="true"></div>
+                  <div class="card-corner card-corner-bl" aria-hidden="true"></div>
+                  <div class="card-corner card-corner-br" aria-hidden="true"></div>
+
+                  <p class="card-kicker" id="previewCardOccasion">HND IT Student Tribute</p>
+                  <h2 class="card-headline" id="previewCardHeadline">Thank You, Dear Lecturer</h2>
+
+                  <div class="card-ornament-rule" aria-hidden="true">
+                    <span class="ornament-line"></span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <polygon points="12 2 15 9 22 12 15 15 12 22 9 15 2 12 9 9" />
+                    </svg>
+                    <span class="ornament-line"></span>
+                  </div>
+
+                  <p class="card-recipient" id="previewCardRecipient">Dear ATI Staff Member,</p>
+                  <p class="card-message-text" id="previewCardBody">
+                    Thank you for sharing your knowledge, offering patient guidance, and encouraging every step of my HND IT journey at ATI. Your dedication has made a lasting difference.
+                  </p>
+                  <p class="card-signature" id="previewCardSender">With sincere appreciation, HND IT Student</p>
+                </div>
+              </article>
+            </div>
+
+            <p class="stage-helper-note">
+              Hover over the card to inspect the foil sheen, or click &ldquo;Download Card (PNG)&rdquo; to render a crisp keepsake image via HTML5 Canvas.
+            </p>
+          </div>
+        </div>
+
+        <canvas id="cardExportCanvas" width="1600" height="1120" hidden aria-hidden="true"></canvas>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-col">
+          <a href="./index.html" class="brand-wordmark">ATI Tribute</a>
+          <p class="footer-summary">
+            A personal student appreciation project created by an HND IT student to honour ATI lecturers, academic staff, and support teams. Not an official ATI institutional platform.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-link-list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About This Appreciation</a></li>
+            <li><a href="./messages.html">Messages of Gratitude</a></li>
+            <li><a href="./create.html">Message Creator</a></li>
+            <li><a href="./cards.html">Digital Cards</a></li>
+            <li><a href="./gallery.html">Staff Appreciation Gallery</a></li>
+            <li><a href="./contact.html">Contact &amp; Feedback</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-theme-col">
+          <h3 class="footer-heading">Atmosphere Preset</h3>
+          <p class="footer-theme-desc">Personalise navy contrast and gold foil warmth across every page.</p>
+          <div class="theme-switcher" role="group" aria-label="Theme finish selector">
+            <button type="button" class="theme-btn" data-theme-option="royal">Royal Navy</button>
+            <button type="button" class="theme-btn" data-theme-option="obsidian">Deep Obsidian</button>
+            <button type="button" class="theme-btn" data-theme-option="champagne">Champagne Gold</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="footer-copyright">&copy; <span data-current-year>2026</span> HND IT Student Tribute Project. Personal student appreciation project &mdash; not an official ATI website.</p>
+        <button type="button" class="back-to-top-btn" id="backToTopBtn">Back to Top &uarr;</button>
+      </div>
+    </footer>
+
+    <div id="toastContainer" class="toast-container" role="status" aria-live="polite"></div>
+
+    <script type="module" src="./js/cards.js"></script>
+  </body>
+</html>

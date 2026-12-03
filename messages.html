@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Messages of Gratitude — A Heartfelt Tribute to ATI Staff</title>
+    <meta
+      name="description"
+      content="Browse, search, favourite, and copy appreciation messages dedicated to ATI lecturers, academic staff, non-academic staff, administrative teams, and technical support."
+    />
+    <meta property="og:title" content="Messages of Gratitude — ATI Staff Tribute" />
+    <meta
+      property="og:description"
+      content="Curated gratitude messages across six ATI staff categories with search, filtering, and favourites."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23061225'/%3E%3Crect x='5' y='5' width='54' height='54' rx='9' fill='none' stroke='%23D4AF37' stroke-width='2'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23D4AF37'%3EA%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body data-page="messages">
+    <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-wordmark">ATI Tribute</a>
+
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <a href="./about.html" class="nav-link">About</a>
+          <a href="./messages.html" class="nav-link is-active" aria-current="page">Messages</a>
+          <a href="./create.html" class="nav-link">Create</a>
+          <a href="./cards.html" class="nav-link">Cards</a>
+          <a href="./gallery.html" class="nav-link">Gallery</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="./contact.html" class="btn btn-gold-outline btn-sm">Contact</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuToggle"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation" hidden>
+        <div class="container mobile-drawer-links">
+          <a href="./index.html" class="mobile-nav-link">Home</a>
+          <a href="./about.html" class="mobile-nav-link">About This Appreciation</a>
+          <a href="./messages.html" class="mobile-nav-link is-active" aria-current="page">Messages of Gratitude</a>
+          <a href="./create.html" class="mobile-nav-link">Message Creator</a>
+          <a href="./cards.html" class="mobile-nav-link">Digital Cards</a>
+          <a href="./gallery.html" class="mobile-nav-link">Staff Gallery</a>
+          <a href="./contact.html" class="mobile-nav-link">Contact &amp; Feedback</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="mainContent">
+      <section class="page-banner">
+        <div class="container">
+          <p class="eyebrow-text">Curated Academic &amp; Staff Tributes</p>
+          <h1 class="page-title">Messages of Gratitude</h1>
+          <p class="page-subtitle">
+            Browse respectful messages written for every group across ATI, search by keyword, save favourites locally, copy text, or launch any tribute inside the Digital Card Studio.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="messages-toolbar" aria-label="Filter and search ATI staff messages">
+            <div class="toolbar-top-row">
+              <div class="search-field-wrap">
+                <label for="messageSearchInput" class="sr-only">Search appreciation messages</label>
+                <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+                <input
+                  type="search"
+                  id="messageSearchInput"
+                  class="form-input search-input"
+                  placeholder="Search by keyword, staff role, or message..."
+                  autocomplete="off"
+                />
+                <button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Clear search" hidden>
+                  &times;
+                </button>
+              </div>
+
+              <button type="button" id="favoritesToggleBtn" class="btn btn-gold-outline btn-sm" aria-pressed="false">
+                Favourites (<span id="favoritesCount" class="tabular-nums">0</span>)
+              </button>
+            </div>
+
+            <div class="category-filter-bar" role="tablist" aria-label="ATI Staff Message Categories">
+              <button type="button" class="filter-tab is-active" data-category="All" role="tab" aria-selected="true">
+                All Categories
+              </button>
+              <button type="button" class="filter-tab" data-category="Thank You to Lecturers" role="tab" aria-selected="false">
+                Thank You to Lecturers
+              </button>
+              <button type="button" class="filter-tab" data-category="Appreciation to Academic Staff" role="tab" aria-selected="false">
+                Appreciation to Academic Staff
+              </button>
+              <button type="button" class="filter-tab" data-category="Gratitude to Non-Academic Staff" role="tab" aria-selected="false">
+                Gratitude to Non-Academic Staff
+              </button>
+              <button type="button" class="filter-tab" data-category="Thank You to Administrative Staff" role="tab" aria-selected="false">
+                Thank You to Administrative Staff
+              </button>
+              <button type="button" class="filter-tab" data-category="Appreciation to Technical and Support Staff" role="tab" aria-selected="false">
+                Technical &amp; Support Staff
+              </button>
+              <button type="button" class="filter-tab" data-category="Special Appreciation to All ATI Staff" role="tab" aria-selected="false">
+                Special Appreciation to All ATI Staff
+              </button>
+            </div>
+
+            <div class="toolbar-status-row">
+              <p id="resultsSummary" class="meta-line tabular-nums">Loading curated collection...</p>
+            </div>
+          </div>
+
+          <div id="messagesGrid" class="messages-grid" aria-live="polite"></div>
+
+          <div id="messagesEmptyState" class="empty-state-panel" hidden>
+            <h2 class="empty-state-title">No matching gratitude messages found</h2>
+            <p class="empty-state-text">
+              Adjust your search keywords, switch categories, or view all messages to continue exploring.
+            </p>
+            <button type="button" id="resetFiltersBtn" class="btn btn-gold-outline btn-sm">Reset Filters</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-col">
+          <a href="./index.html" class="brand-wordmark">ATI Tribute</a>
+          <p class="footer-summary">
+            A personal student appreciation project created by an HND IT student to honour ATI lecturers, academic staff, and support teams. Not an official ATI institutional platform.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-link-list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About This Appreciation</a></li>
+            <li><a href="./messages.html">Messages of Gratitude</a></li>
+            <li><a href="./create.html">Message Creator</a></li>
+            <li><a href="./cards.html">Digital Cards</a></li>
+            <li><a href="./gallery.html">Staff Appreciation Gallery</a></li>
+            <li><a href="./contact.html">Contact &amp; Feedback</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-theme-col">
+          <h3 class="footer-heading">Atmosphere Preset</h3>
+          <p class="footer-theme-desc">Personalise navy contrast and gold foil warmth across every page.</p>
+          <div class="theme-switcher" role="group" aria-label="Theme finish selector">
+            <button type="button" class="theme-btn" data-theme-option="royal">Royal Navy</button>
+            <button type="button" class="theme-btn" data-theme-option="obsidian">Deep Obsidian</button>
+            <button type="button" class="theme-btn" data-theme-option="champagne">Champagne Gold</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="footer-copyright">&copy; <span data-current-year>2026</span> HND IT Student Tribute Project. Personal student appreciation project &mdash; not an official ATI website.</p>
+        <button type="button" class="back-to-top-btn" id="backToTopBtn">Back to Top &uarr;</button>
+      </div>
+    </footer>
+
+    <div id="toastContainer" class="toast-container" role="status" aria-live="polite"></div>
+
+    <script type="module" src="./js/messages.js"></script>
+  </body>
+</html>

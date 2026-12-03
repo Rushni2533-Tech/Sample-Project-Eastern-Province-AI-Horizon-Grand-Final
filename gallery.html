@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATI Staff Appreciation Gallery — A Heartfelt Tribute to ATI Staff</title>
+    <meta
+      name="description"
+      content="Dedicated appreciation sections honouring ATI lecturers, academic coordinators, administrative, office, technical, library, and all support staff members."
+    />
+    <meta property="og:title" content="ATI Staff Appreciation Gallery — HND IT Tribute" />
+    <meta
+      property="og:description"
+      content="Recognising every group of dedicated ATI staff, with optional local space for students to add authentic tributes and authorised photographs."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23061225'/%3E%3Crect x='5' y='5' width='54' height='54' rx='9' fill='none' stroke='%23D4AF37' stroke-width='2'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23D4AF37'%3EA%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body data-page="gallery">
+    <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-wordmark">ATI Tribute</a>
+
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <a href="./about.html" class="nav-link">About</a>
+          <a href="./messages.html" class="nav-link">Messages</a>
+          <a href="./create.html" class="nav-link">Create</a>
+          <a href="./cards.html" class="nav-link">Cards</a>
+          <a href="./gallery.html" class="nav-link is-active" aria-current="page">Gallery</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="./contact.html" class="btn btn-gold-outline btn-sm">Contact</a>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuToggle"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile Navigation" hidden>
+        <div class="container mobile-drawer-links">
+          <a href="./index.html" class="mobile-nav-link">Home</a>
+          <a href="./about.html" class="mobile-nav-link">About This Appreciation</a>
+          <a href="./messages.html" class="mobile-nav-link">Messages of Gratitude</a>
+          <a href="./create.html" class="mobile-nav-link">Message Creator</a>
+          <a href="./cards.html" class="mobile-nav-link">Digital Cards</a>
+          <a href="./gallery.html" class="mobile-nav-link is-active" aria-current="page">Staff Gallery</a>
+          <a href="./contact.html" class="mobile-nav-link">Contact &amp; Feedback</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="mainContent">
+      <section class="page-banner">
+        <div class="container">
+          <p class="eyebrow-text">Honouring Every Department</p>
+          <h1 class="page-title">ATI Staff Appreciation Gallery</h1>
+          <p class="page-subtitle">
+            Every role at ATI helps make student learning possible. Below are dedicated tributes to all seven staff groups, followed by a private browser-stored space where you may add authentic staff names and authorised photographs.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header-split">
+            <div>
+              <p class="eyebrow-text">Department Tributes</p>
+              <h2 class="section-title">Seven Pillars of the ATI Community</h2>
+            </div>
+            <p class="section-lead">
+              Respecting privacy and authenticity, no staff names, photographs, or qualifications are fabricated. Click any group to copy its tribute or open it in the Digital Card Studio.
+            </p>
+          </div>
+
+          <div id="staffGroupsGrid" class="gallery-groups-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section section-deep">
+        <div class="container">
+          <div class="local-storage-notice" role="note">
+            <h2 class="notice-heading">Add Authentic Staff Information &amp; Authorised Photographs</h2>
+            <p class="notice-copy">
+              To keep this personal student tribute accurate and respectful, you can add real staff names, roles, personal messages, and authorised photographs below. Entries are saved locally in your browser via <code>localStorage</code> and never uploaded to any external server.
+            </p>
+          </div>
+
+          <div class="studio-split">
+            <div class="luxury-panel">
+              <h3 class="panel-title">Add Authentic Staff Tribute</h3>
+              <p class="panel-subtitle">Use only verified names and photographs you are authorised to display.</p>
+
+              <form id="staffEntryForm" class="atelier-form" novalidate>
+                <div class="form-group">
+                  <label for="galleryStaffName" class="form-label">Staff Member&rsquo;s Name</label>
+                  <input
+                    type="text"
+                    id="galleryStaffName"
+                    class="form-input"
+                    placeholder="Enter authentic staff name"
+                    maxlength="70"
+                    required
+                  />
+                  <p id="galleryStaffNameError" class="form-error" role="alert" hidden></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="galleryStaffRole" class="form-label">Staff Group / Department</label>
+                  <select id="galleryStaffRole" class="form-select" required>
+                    <option value="">Select staff group...</option>
+                    <option value="Lecturers and Instructors">Lecturers and Instructors</option>
+                    <option value="Academic Coordinators">Academic Coordinators</option>
+                    <option value="Administrative Staff">Administrative Staff</option>
+                    <option value="Office Staff">Office Staff</option>
+                    <option value="Technical Support Staff">Technical Support Staff</option>
+                    <option value="Library Staff">Library Staff</option>
+                    <option value="Dedicated ATI Support Staff">All Other Dedicated ATI Staff Members</option>
+                  </select>
+                  <p id="galleryStaffRoleError" class="form-error" role="alert" hidden></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="galleryStaffPhoto" class="form-label">Authorised Photograph (Optional, max 800 KB)</label>
+                  <input
+                    type="file"
+                    id="galleryStaffPhoto"
+                    class="form-input file-input-control"
+                    accept="image/*"
+                  />
+                  <p id="galleryPhotoPreviewName" class="meta-line">No photograph selected &mdash; a gold crest monogram will be shown.</p>
+                </div>
+
+                <div class="form-group">
+                  <label for="galleryStaffMessage" class="form-label">Personal Dedication Message</label>
+                  <textarea
+                    id="galleryStaffMessage"
+                    class="form-textarea"
+                    rows="4"
+                    maxlength="360"
+                    placeholder="Write your sincere gratitude note for this staff member..."
+                    required
+                  ></textarea>
+                  <p id="galleryStaffMessageError" class="form-error" role="alert" hidden></p>
+                </div>
+
+                <div class="form-actions-bar">
+                  <button type="submit" class="btn btn-gold">Add to Gallery</button>
+                  <button type="button" id="resetGalleryFormBtn" class="btn btn-ghost">Reset</button>
+                </div>
+              </form>
+            </div>
+
+            <aside class="luxury-panel history-panel" aria-label="Authentic Student-Added Tributes">
+              <div class="history-header">
+                <div>
+                  <h3 class="panel-title">Student-Added Tributes</h3>
+                  <p class="meta-line tabular-nums" id="customGalleryCount">0 authentic entries</p>
+                </div>
+                <button type="button" id="clearGalleryEntriesBtn" class="btn btn-ghost btn-sm" hidden>
+                  Clear All
+                </button>
+              </div>
+
+              <div id="customGalleryList" class="custom-gallery-list" aria-live="polite"></div>
+
+              <div id="customGalleryEmpty" class="empty-state-compact">
+                <p class="empty-state-title">No custom staff entries added yet</p>
+                <p class="empty-state-text">
+                  Add an authentic staff tribute using the form to build your personalised ATI appreciation showcase locally.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-col">
+          <a href="./index.html" class="brand-wordmark">ATI Tribute</a>
+          <p class="footer-summary">
+            A personal student appreciation project created by an HND IT student to honour ATI lecturers, academic staff, and support teams. Not an official ATI institutional platform.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-link-list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About This Appreciation</a></li>
+            <li><a href="./messages.html">Messages of Gratitude</a></li>
+            <li><a href="./create.html">Message Creator</a></li>
+            <li><a href="./cards.html">Digital Cards</a></li>
+            <li><a href="./gallery.html">Staff Appreciation Gallery</a></li>
+            <li><a href="./contact.html">Contact &amp; Feedback</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-theme-col">
+          <h3 class="footer-heading">Atmosphere Preset</h3>
+          <p class="footer-theme-desc">Personalise navy contrast and gold foil warmth across every page.</p>
+          <div class="theme-switcher" role="group" aria-label="Theme finish selector">
+            <button type="button" class="theme-btn" data-theme-option="royal">Royal Navy</button>
+            <button type="button" class="theme-btn" data-theme-option="obsidian">Deep Obsidian</button>
+            <button type="button" class="theme-btn" data-theme-option="champagne">Champagne Gold</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="footer-copyright">&copy; <span data-current-year>2026</span> HND IT Student Tribute Project. Personal student appreciation project &mdash; not an official ATI website.</p>
+        <button type="button" class="back-to-top-btn" id="backToTopBtn">Back to Top &uarr;</button>
+      </div>
+    </footer>
+
+    <div id="toastContainer" class="toast-container" role="status" aria-live="polite"></div>
+
+    <script type="module" src="./js/gallery.js"></script>
+  </body>
+</html>
